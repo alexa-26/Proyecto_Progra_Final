@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-mergeDebugResources-3:\\layout\\activity_intro.xml",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-main-6:\\layout\\activity_intro.xml"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-mergeDebugResources-3:\\layout\\card_company.xml",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-main-6:\\layout\\card_company.xml"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-mergeDebugResources-3:\\layout\\activity_form_user.xml",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-main-6:\\layout\\activity_form_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-mergeDebugResources-3:\\layout\\activity_developer_info.xml",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-main-6:\\layout\\activity_developer_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-mergeDebugResources-3:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-main-6:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-mergeDebugResources-3:\\layout\\card_worker.xml",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-main-6:\\layout\\card_worker.xml"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-mergeDebugResources-3:\\layout\\activity_show_worker.xml",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-main-6:\\layout\\activity_show_worker.xml"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-mergeDebugResources-3:\\layout\\card_user.xml",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-main-6:\\layout\\card_user.xml"
+    },
+    {
+        "merged": "com.edu.uptc.ejerciciosdidacticos.app-mergeDebugResources-3:/layout/activity_home.xml",
+        "source": "com.edu.uptc.ejerciciosdidacticos.app-main-6:/layout/activity_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-mergeDebugResources-3:\\layout\\activity_home.xml",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-main-6:\\layout\\activity_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-mergeDebugResources-3:\\layout\\activity_show_user.xml",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-main-6:\\layout\\activity_show_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-mergeDebugResources-3:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-mergeDebugResources-3:\\layout\\activity_form_worker.xml",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-main-6:\\layout\\activity_form_worker.xml"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-mergeDebugResources-3:\\layout\\activity_show_company.xml",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-main-6:\\layout\\activity_show_company.xml"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-mergeDebugResources-3:\\layout\\activity_form_company.xml",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.13\\com.edu.uptc.ejerciciosdidacticos.app-main-6:\\layout\\activity_form_company.xml"
+    }
+]

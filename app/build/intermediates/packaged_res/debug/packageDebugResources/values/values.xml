@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="blue_ligth">#03A9F4</color>
+    <color name="purple_ligth">#30FFFFFF</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">EjerciciosDidacticos</string>
+    <string name="app_title">Ingreso al sistema</string>
+    <string name="app_title_form_users">Formulario de usuarios</string>
+    <string name="hint_password">Ingrese la contraseña</string>
+    <string name="hint_username">Ingrese el nombre de usuario</string>
+    <string name="text_button">Aceptar</string>
+    <string name="text_button_back">Volver</string>
+    <string name="text_forgot_password">¿Olvidó su contraseña?</string>
+    <style name="Base.Theme.EjerciciosDidacticos" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="Theme.EjerciciosDidacticos" parent="Base.Theme.EjerciciosDidacticos"/>
+</resources>

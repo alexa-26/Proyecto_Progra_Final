@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    tools:context=".worker.ui.FormWorkerActivity">
+
+    <RelativeLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="40dp">
+
+        <TextView
+            android:id="@+id/titleWorker"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="30dp"
+            android:gravity="center"
+            android:text="Registrar Trabajador"
+            android:textColor="@color/white"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/inputNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/titleWorker"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="40dp"
+            android:layout_marginEnd="20dp"
+            android:background="@color/purple_ligth"
+            android:hint="Nombre"
+            android:inputType="textCapWords"
+            android:padding="15dp"
+            android:textColorHint="@color/white" />
+
+        <EditText
+            android:id="@+id/inputApellido"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/inputNombre"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="20dp"
+            android:background="@color/purple_ligth"
+            android:hint="Apellido"
+            android:inputType="textCapWords"
+            android:padding="15dp"
+            android:textColorHint="@color/white" />
+
+        <EditText
+            android:id="@+id/inputCedula"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/inputApellido"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="20dp"
+            android:background="@color/purple_ligth"
+            android:hint="Cédula"
+            android:inputType="number"
+            android:padding="15dp"
+            android:textColorHint="@color/white" />
+
+        <EditText
+            android:id="@+id/inputCargo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/inputCedula"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="20dp"
+            android:background="@color/purple_ligth"
+            android:hint="Cargo"
+            android:inputType="text"
+            android:padding="15dp"
+            android:textColorHint="@color/white" />
+
+        <EditText
+            android:id="@+id/inputSalario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/inputCargo"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="20dp"
+            android:background="@color/purple_ligth"
+            android:hint="Salario"
+            android:inputType="numberDecimal"
+            android:padding="15dp"
+            android:textColorHint="@color/white" />
+
+        <EditText
+            android:id="@+id/inputFecha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/inputSalario"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="20dp"
+            android:background="@color/purple_ligth"
+            android:hint="Fecha ingreso (dd/mm/aaaa)"
+            android:inputType="date"
+            android:padding="15dp"
+            android:textColorHint="@color/white" />
+
+        <Spinner
+            android:id="@+id/spinnerEmpresa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/inputFecha"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="20dp"
+            android:background="@color/purple_ligth"
+            android:padding="15dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonBack"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/spinnerEmpresa"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="40dp"
+            android:backgroundTint="@color/blue_ligth"
+            android:text="Volver" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonAccept"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/spinnerEmpresa"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="40dp"
+            android:layout_toEndOf="@id/buttonBack"
+            android:backgroundTint="@color/blue_ligth"
+            android:text="Registrar" />
+
+    </RelativeLayout>
+</ScrollView>

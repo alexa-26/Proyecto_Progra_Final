@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardViewWorker"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="12dp"
+    android:padding="4dp"
+    app:cardBackgroundColor="#8A1E70"
+    app:cardCornerRadius="35dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/idImageWorker"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginEnd="16dp"
+            android:src="@drawable/outline_account_box_24" />
+
+        <TextView
+            android:id="@+id/idWorkerName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_toEndOf="@id/idImageWorker"
+            android:text="Nombre Completo"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/idWorkerCedula"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/idWorkerName"
+            android:layout_marginTop="5dp"
+            android:layout_toEndOf="@id/idImageWorker"
+            android:text="CC: 123456789"
+            android:textColor="@color/white"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/idWorkerCargo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/idWorkerCedula"
+            android:layout_marginTop="5dp"
+            android:layout_toEndOf="@id/idImageWorker"
+            android:text="Cargo"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/idWorkerSalario"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/idWorkerCargo"
+            android:layout_marginTop="5dp"
+            android:layout_toEndOf="@id/idImageWorker"
+            android:text="$0.00"
+            android:textColor="@color/white"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/idWorkerEmpresa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/idImageWorker"
+            android:layout_marginTop="15dp"
+            android:text="Empresa"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:textStyle="italic" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonUpdate"
+            android:layout_width="115dp"
+            android:layout_height="50dp"
+            android:layout_below="@id/idWorkerEmpresa"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="10dp"
+            android:backgroundTint="@color/white"
+            android:text="Actualizar"
+            android:textColor="#8A1E70" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonDelete"
+            android:layout_width="115dp"
+            android:layout_height="50dp"
+            android:layout_below="@id/idWorkerEmpresa"
+            android:layout_marginTop="20dp"
+            android:layout_toEndOf="@id/buttonUpdate"
+            android:backgroundTint="@color/white"
+            android:text="Eliminar"
+            android:textColor="#8A1E70" />
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>
