@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.EjerciciosDidacticos">
+
+        <!-- INTRO -->
+        <activity
+            android:name=".IntroActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <!-- LOGIN -->
+        <activity android:name=".login.ui.LoginActivity" android:exported="false"/>
+
+        <!-- HOME -->
+        <activity android:name=".HomeActivity" android:exported="false"/>
+
+        <!-- DEVELOPER INFO -->
+        <activity android:name=".DeveloperInfoActivity" android:exported="false"/>
+
+        <!-- USER -->
+        <activity android:name=".showuser.ui.FormUserActivity" android:exported="false"/>
+        <activity android:name=".showuser.ui.ShowUserActivity" android:exported="false"/>
+
+        <!-- COMPANY -->
+        <activity android:name=".company.ui.FormCompanyActivity" android:exported="false"/>
+        <activity android:name=".company.ui.ShowCompanyActivity" android:exported="false"/>
+
+        <!-- WORKER -->
+        <activity android:name=".worker.ui.FormWorkerActivity" android:exported="false"/>
+        <activity android:name=".worker.ui.ShowWorkerActivity" android:exported="false"/>
+
+    </application>
+
+</manifest>
